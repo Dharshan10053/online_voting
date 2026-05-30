@@ -1,0 +1,275 @@
+{
+  "communities": {
+    "0": [
+      "application_admin_candidateadmin",
+      "application_admin_electionadmin",
+      "application_admin_partyadmin",
+      "application_admin_py",
+      "application_admin_voteadmin",
+      "application_admin_voteradmin",
+      "application_forms_candidateprofileform",
+      "application_forms_meta",
+      "application_forms_py",
+      "application_forms_voterprofileform",
+      "application_models_candidate",
+      "application_models_election",
+      "application_models_meta",
+      "application_models_party",
+      "application_models_py",
+      "application_models_rationale_25",
+      "application_models_rationale_9",
+      "application_models_rationale_92",
+      "application_models_timestampedmodel",
+      "application_models_vote",
+      "application_models_vote_str",
+      "application_models_voter"
+    ],
+    "1": [
+      "application_forms_userregistrationform",
+      "application_forms_userregistrationform_clean",
+      "application_views_add_election",
+      "application_views_add_party",
+      "application_views_admin_login_view",
+      "application_views_cast_vote_made",
+      "application_views_elections",
+      "application_views_home",
+      "application_views_is_admin",
+      "application_views_login_view",
+      "application_views_logout_view",
+      "application_views_py",
+      "application_views_rationale_231",
+      "application_views_rationale_294",
+      "application_views_register",
+      "application_views_result",
+      "application_views_view_candidates",
+      "application_views_view_result",
+      "application_views_vote_made",
+      "application_views_voter_list",
+      "application_views_voter_registration",
+      "candidateregistration_html"
+    ],
+    "2": [
+      "addelection_html",
+      "addparty_html",
+      "base_html",
+      "candidatelist_html",
+      "home_html",
+      "login_html",
+      "readme_rbac",
+      "readme_transaction_safety",
+      "register_html",
+      "select_election_html",
+      "view_candidates_html",
+      "view_election_html",
+      "votecount_html",
+      "voter_list_html",
+      "voterregister_html"
+    ],
+    "3": [
+      "application_tests_authenticationandrbacintegrationtests",
+      "application_tests_authenticationandrbacintegrationtests_test_admin_user_can_access_admin_routes",
+      "application_tests_authenticationandrbacintegrationtests_test_standard_user_cannot_access_admin_routes",
+      "application_tests_py",
+      "application_tests_rationale_24",
+      "application_tests_rationale_36",
+      "application_tests_rationale_64",
+      "application_tests_rationale_83",
+      "application_tests_votingtransactionintegrationtests",
+      "application_tests_votingtransactionintegrationtests_setup",
+      "application_tests_votingtransactionintegrationtests_test_duplicate_vote_prevention_integrity_error",
+      "application_tests_votingtransactionintegrationtests_test_successful_vote_transaction",
+      "testcase"
+    ],
+    "4": [
+      "appconfig",
+      "application_apps_applicationconfig",
+      "application_apps_py"
+    ],
+    "5": [
+      "application_init_py",
+      "application_urls_py"
+    ],
+    "6": [
+      "application_migrations_0001_initial_py",
+      "migrations_0001_initial_migration"
+    ],
+    "7": [
+      "application_migrations_0004_cast_vote_py",
+      "migrations_0004_cast_vote_migration"
+    ],
+    "8": [
+      "application_migrations_0005_election_alter_candidate_age_alter_candidate_mobile_and_more_py",
+      "migrations_0005_election_alter_candidate_age_alter_candidate_mobile_and_more_migration"
+    ],
+    "9": [
+      "application_migrations_0006_alter_party_options_candidate_created_at_and_more_py",
+      "migrations_0006_alter_party_options_candidate_created_at_and_more_migration"
+    ],
+    "10": [
+      "application_migrations_0002_auto_20250310_0119_py",
+      "migrations_0002_auto_20250310_0119_migration"
+    ],
+    "11": [
+      "application_migrations_0003_delete_election_date_py",
+      "migrations_0003_delete_election_date_migration"
+    ],
+    "12": [
+      "online_voting_settings_py",
+      "online_voting_settings_rationale_1"
+    ],
+    "13": [
+      "online_voting_urls_py",
+      "online_voting_urls_rationale_1"
+    ],
+    "14": [
+      "online_voting_wsgi_py",
+      "online_voting_wsgi_rationale_1"
+    ],
+    "15": [
+      "manage_py"
+    ],
+    "16": [
+      "application_migrations_init_py"
+    ],
+    "17": [
+      "online_voting_init_py"
+    ],
+    "18": [
+      "readme_django_online_voting_system"
+    ]
+  },
+  "cohesion": {
+    "0": 0.329004329004329,
+    "1": 0.10822510822510822,
+    "2": 0.1523809523809524,
+    "3": 0.1794871794871795,
+    "4": 0.6666666666666666,
+    "5": 1.0,
+    "6": 1.0,
+    "7": 1.0,
+    "8": 1.0,
+    "9": 1.0,
+    "10": 1.0,
+    "11": 1.0,
+    "12": 1.0,
+    "13": 1.0,
+    "14": 1.0,
+    "15": 1.0,
+    "16": 1.0,
+    "17": 1.0,
+    "18": 1.0
+  },
+  "gods": [
+    {
+      "id": "application_models_voter",
+      "label": "Voter",
+      "degree": 19
+    },
+    {
+      "id": "application_models_election",
+      "label": "Election",
+      "degree": 18
+    },
+    {
+      "id": "application_models_party",
+      "label": "Party",
+      "degree": 18
+    },
+    {
+      "id": "application_models_candidate",
+      "label": "Candidate",
+      "degree": 18
+    },
+    {
+      "id": "application_models_vote",
+      "label": "Vote",
+      "degree": 14
+    },
+    {
+      "id": "base_html",
+      "label": "Base Template",
+      "degree": 14
+    },
+    {
+      "id": "application_forms_userregistrationform",
+      "label": "UserRegistrationForm",
+      "degree": 10
+    },
+    {
+      "id": "application_tests_authenticationandrbacintegrationtests",
+      "label": "AuthenticationAndRBACIntegrationTests",
+      "degree": 10
+    },
+    {
+      "id": "application_tests_votingtransactionintegrationtests",
+      "label": "VotingTransactionIntegrationTests",
+      "degree": 10
+    },
+    {
+      "id": "application_forms_voterprofileform",
+      "label": "VoterProfileForm",
+      "degree": 7
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Candidate Registration Template",
+      "target": "CandidateProfileForm",
+      "source_files": [
+        "template/candidateregistration.html",
+        "application/forms.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "crosses file types (code \u2194 doc); connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "Candidate Registration Template",
+      "target": "UserRegistrationForm",
+      "source_files": [
+        "template/candidateregistration.html",
+        "application/forms.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "crosses file types (code \u2194 doc); connects across different repos/directories"
+    },
+    {
+      "source": "Base Template",
+      "target": "Role-Based Access Control (RBAC)",
+      "source_files": [
+        "template/base.html",
+        "README.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `Role-Based Access Control (RBAC)` unexpectedly reaches hub `Base Template`"
+    },
+    {
+      "source": "Candidate List Template",
+      "target": "Financial-Grade Transaction Safety",
+      "source_files": [
+        "template/candidatelist.html",
+        "README.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    },
+    {
+      "source": "UserRegistrationForm",
+      "target": "Candidate",
+      "source_files": [
+        "application/forms.py",
+        "application/models.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    }
+  ],
+  "tokens": {
+    "input": 22614,
+    "output": 2226
+  }
+}

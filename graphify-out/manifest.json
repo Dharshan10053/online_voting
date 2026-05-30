@@ -1,0 +1,102 @@
+{
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\manage.py": {
+    "mtime": 1744306464.244217,
+    "ast_hash": "ca6ac708732bb666f9d2e0d7e97af507",
+    "semantic_hash": "ca6ac708732bb666f9d2e0d7e97af507"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\application\\admin.py": {
+    "mtime": 1779908707.024393,
+    "ast_hash": "d65b444cbfe90731706170ce344ec49c",
+    "semantic_hash": "d65b444cbfe90731706170ce344ec49c"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\application\\apps.py": {
+    "mtime": 1744306464.2915924,
+    "ast_hash": "c8ae3dab871c8ab29f17057507229b33",
+    "semantic_hash": "c8ae3dab871c8ab29f17057507229b33"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\application\\forms.py": {
+    "mtime": 1779908645.4104874,
+    "ast_hash": "9dc8eb14f58a8cce1788565aad3f567f",
+    "semantic_hash": "9dc8eb14f58a8cce1788565aad3f567f"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\application\\models.py": {
+    "mtime": 1779910406.2356875,
+    "ast_hash": "efd6a363a3e415507f514618e12a6662",
+    "semantic_hash": "efd6a363a3e415507f514618e12a6662"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\application\\tests.py": {
+    "mtime": 1779910210.490488,
+    "ast_hash": "63f08944a42f93536beb3e51067978a9",
+    "semantic_hash": "63f08944a42f93536beb3e51067978a9"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\application\\urls.py": {
+    "mtime": 1779908408.6801395,
+    "ast_hash": "ced9998afcd23f2c201a28a04a1105c9",
+    "semantic_hash": "ced9998afcd23f2c201a28a04a1105c9"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\application\\views.py": {
+    "mtime": 1779910416.5710437,
+    "ast_hash": "e83e05c3efdd99228f52256638b5aa06",
+    "semantic_hash": "e83e05c3efdd99228f52256638b5aa06"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\application\\__init__.py": {
+    "mtime": 1744306464.2657974,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\application\\migrations\\0001_initial.py": {
+    "mtime": 1744306464.450857,
+    "ast_hash": "138ac8dd19f31aeeb98032f08446ceb3",
+    "semantic_hash": "138ac8dd19f31aeeb98032f08446ceb3"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\application\\migrations\\0002_auto_20250310_0119.py": {
+    "mtime": 1744306464.466368,
+    "ast_hash": "3afe41b04c1ae4f73ae04d93df5d625d",
+    "semantic_hash": "3afe41b04c1ae4f73ae04d93df5d625d"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\application\\migrations\\0003_delete_election_date.py": {
+    "mtime": 1744306464.4816506,
+    "ast_hash": "c64db06cb66d12444991fbd701a1bae5",
+    "semantic_hash": "c64db06cb66d12444991fbd701a1bae5"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\application\\migrations\\0004_cast_vote.py": {
+    "mtime": 1744306464.4951801,
+    "ast_hash": "5e4429dc46df5593844a00ff05d7129c",
+    "semantic_hash": "5e4429dc46df5593844a00ff05d7129c"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\application\\migrations\\0005_election_alter_candidate_age_alter_candidate_mobile_and_more.py": {
+    "mtime": 1779791782.536754,
+    "ast_hash": "76d45cfbfafb116fc1cd1f6f30ab8ecd",
+    "semantic_hash": "76d45cfbfafb116fc1cd1f6f30ab8ecd"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\application\\migrations\\0006_alter_party_options_candidate_created_at_and_more.py": {
+    "mtime": 1779908103.5666835,
+    "ast_hash": "e6b7826e750cf071e8d2b7dc3fb53f15",
+    "semantic_hash": "e6b7826e750cf071e8d2b7dc3fb53f15"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\application\\migrations\\__init__.py": {
+    "mtime": 1744306464.4364183,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\online_voting\\settings.py": {
+    "mtime": 1779910319.2059073,
+    "ast_hash": "61f3f39a1eaa708c376a7fc0794882f4",
+    "semantic_hash": "61f3f39a1eaa708c376a7fc0794882f4"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\online_voting\\urls.py": {
+    "mtime": 1779908408.7458737,
+    "ast_hash": "5c339af5fefc2c1d4a606fe6cfb622f2",
+    "semantic_hash": "5c339af5fefc2c1d4a606fe6cfb622f2"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\online_voting\\wsgi.py": {
+    "mtime": 1744306464.6603582,
+    "ast_hash": "d0968af57dee1ff4ef23a2c02e36077e",
+    "semantic_hash": "d0968af57dee1ff4ef23a2c02e36077e"
+  },
+  "C:\\Users\\jayan\\OneDrive\\Desktop\\DHARSHAN\\3 online_voting\\online_voting\\__init__.py": {
+    "mtime": 1744306464.6146722,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  }
+}

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "votecount_html", "label": "Vote Count Template", "file_type": "code", "source_file": "template/votecount.html"}], "edges": [{"source": "votecount_html", "target": "base_html", "relation": "implements", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "template/votecount.html"}], "hyperedges": []}

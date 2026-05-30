@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block main %}
+<div class="flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-md w-full space-y-8 bg-white p-10 rounded-2xl shadow-xl border border-gray-100">
+        <div>
+            <div class="mx-auto w-16 h-16 bg-brand-100 rounded-full flex items-center justify-center mb-4">
+                <svg class="w-8 h-8 text-brand-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+            </div>
+            <h2 class="mt-2 text-center text-3xl font-extrabold text-gray-900">
+                Create Election
+            </h2>
+            <p class="mt-2 text-center text-sm text-gray-600">
+                Define a new election period for voters.
+            </p>
+        </div>
+        
+        <form class="mt-8 space-y-6" action="{% url 'add_election' %}" method="POST">
+            {% csrf_token %}
+            
+            <div class="space-y-4">
+                <div>
+                    <label for="name" class="block text-sm font-medium text-gray-700">Election Name</label>
+                    <div class="mt-1">
+                        <input id="name" name="name" type="text" required class="focus:ring-brand-500 focus:border-brand-500 block w-full sm:text-sm border-gray-300 rounded-lg bg-gray-50 py-3 px-4 border outline-none transition-all" placeholder="e.g. 2026 General Election">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="start_date" class="block text-sm font-medium text-gray-700">Start Date</label>
+                    <div class="mt-1">
+                        <input id="start_date" name="start_date" type="date" required class="focus:ring-brand-500 focus:border-brand-500 block w-full sm:text-sm border-gray-300 rounded-lg bg-gray-50 py-3 px-4 border outline-none transition-all">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="end_date" class="block text-sm font-medium text-gray-700">End Date</label>
+                    <div class="mt-1">
+                        <input id="end_date" name="end_date" type="date" required class="focus:ring-brand-500 focus:border-brand-500 block w-full sm:text-sm border-gray-300 rounded-lg bg-gray-50 py-3 px-4 border outline-none transition-all">
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-2">
+                <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent text-sm font-medium rounded-lg text-white bg-brand-600 hover:bg-brand-700 shadow-lg shadow-brand-500/30 transition-all duration-200">
+                    Create Election
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}

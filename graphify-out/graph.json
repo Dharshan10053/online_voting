@@ -1,0 +1,2633 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "manage.py",
+      "file_type": "code",
+      "source_file": "manage.py",
+      "source_location": "L1",
+      "id": "manage_py",
+      "community": 15,
+      "norm_label": "manage.py"
+    },
+    {
+      "label": "admin.py",
+      "file_type": "code",
+      "source_file": "application/admin.py",
+      "source_location": "L1",
+      "id": "application_admin_py",
+      "community": 0,
+      "norm_label": "admin.py"
+    },
+    {
+      "label": "CandidateAdmin",
+      "file_type": "code",
+      "source_file": "application/admin.py",
+      "source_location": "L5",
+      "id": "application_admin_candidateadmin",
+      "community": 0,
+      "norm_label": "candidateadmin"
+    },
+    {
+      "label": "VoterAdmin",
+      "file_type": "code",
+      "source_file": "application/admin.py",
+      "source_location": "L10",
+      "id": "application_admin_voteradmin",
+      "community": 0,
+      "norm_label": "voteradmin"
+    },
+    {
+      "label": "VoteAdmin",
+      "file_type": "code",
+      "source_file": "application/admin.py",
+      "source_location": "L15",
+      "id": "application_admin_voteadmin",
+      "community": 0,
+      "norm_label": "voteadmin"
+    },
+    {
+      "label": "ElectionAdmin",
+      "file_type": "code",
+      "source_file": "application/admin.py",
+      "source_location": "L20",
+      "id": "application_admin_electionadmin",
+      "community": 0,
+      "norm_label": "electionadmin"
+    },
+    {
+      "label": "PartyAdmin",
+      "file_type": "code",
+      "source_file": "application/admin.py",
+      "source_location": "L25",
+      "id": "application_admin_partyadmin",
+      "community": 0,
+      "norm_label": "partyadmin"
+    },
+    {
+      "label": "apps.py",
+      "file_type": "code",
+      "source_file": "application/apps.py",
+      "source_location": "L1",
+      "id": "application_apps_py",
+      "community": 4,
+      "norm_label": "apps.py"
+    },
+    {
+      "label": "ApplicationConfig",
+      "file_type": "code",
+      "source_file": "application/apps.py",
+      "source_location": "L4",
+      "id": "application_apps_applicationconfig",
+      "community": 4,
+      "norm_label": "applicationconfig"
+    },
+    {
+      "label": "AppConfig",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "appconfig",
+      "community": 4,
+      "norm_label": "appconfig"
+    },
+    {
+      "label": "forms.py",
+      "file_type": "code",
+      "source_file": "application/forms.py",
+      "source_location": "L1",
+      "id": "application_forms_py",
+      "community": 0,
+      "norm_label": "forms.py"
+    },
+    {
+      "label": "UserRegistrationForm",
+      "file_type": "code",
+      "source_file": "application/forms.py",
+      "source_location": "L5",
+      "id": "application_forms_userregistrationform",
+      "community": 1,
+      "norm_label": "userregistrationform"
+    },
+    {
+      "label": "Meta",
+      "file_type": "code",
+      "source_file": "application/forms.py",
+      "source_location": "L9",
+      "id": "application_forms_meta",
+      "community": 0,
+      "norm_label": "meta"
+    },
+    {
+      "label": ".clean()",
+      "file_type": "code",
+      "source_file": "application/forms.py",
+      "source_location": "L18",
+      "id": "application_forms_userregistrationform_clean",
+      "community": 1,
+      "norm_label": ".clean()"
+    },
+    {
+      "label": "VoterProfileForm",
+      "file_type": "code",
+      "source_file": "application/forms.py",
+      "source_location": "L28",
+      "id": "application_forms_voterprofileform",
+      "community": 0,
+      "norm_label": "voterprofileform"
+    },
+    {
+      "label": "CandidateProfileForm",
+      "file_type": "code",
+      "source_file": "application/forms.py",
+      "source_location": "L39",
+      "id": "application_forms_candidateprofileform",
+      "community": 0,
+      "norm_label": "candidateprofileform"
+    },
+    {
+      "label": "models.py",
+      "file_type": "code",
+      "source_file": "application/models.py",
+      "source_location": "L1",
+      "id": "application_models_py",
+      "community": 0,
+      "norm_label": "models.py"
+    },
+    {
+      "label": "TimeStampedModel",
+      "file_type": "code",
+      "source_file": "application/models.py",
+      "source_location": "L8",
+      "id": "application_models_timestampedmodel",
+      "community": 0,
+      "norm_label": "timestampedmodel"
+    },
+    {
+      "label": "Meta",
+      "file_type": "code",
+      "source_file": "application/models.py",
+      "source_location": "L17",
+      "id": "application_models_meta",
+      "community": 0,
+      "norm_label": "meta"
+    },
+    {
+      "label": "Voter",
+      "file_type": "code",
+      "source_file": "application/models.py",
+      "source_location": "L24",
+      "id": "application_models_voter",
+      "community": 0,
+      "norm_label": "voter"
+    },
+    {
+      "label": "Election",
+      "file_type": "code",
+      "source_file": "application/models.py",
+      "source_location": "L43",
+      "id": "application_models_election",
+      "community": 0,
+      "norm_label": "election"
+    },
+    {
+      "label": "Party",
+      "file_type": "code",
+      "source_file": "application/models.py",
+      "source_location": "L62",
+      "id": "application_models_party",
+      "community": 0,
+      "norm_label": "party"
+    },
+    {
+      "label": "Candidate",
+      "file_type": "code",
+      "source_file": "application/models.py",
+      "source_location": "L75",
+      "id": "application_models_candidate",
+      "community": 0,
+      "norm_label": "candidate"
+    },
+    {
+      "label": "Vote",
+      "file_type": "code",
+      "source_file": "application/models.py",
+      "source_location": "L91",
+      "id": "application_models_vote",
+      "community": 0,
+      "norm_label": "vote"
+    },
+    {
+      "label": ".__str__()",
+      "file_type": "code",
+      "source_file": "application/models.py",
+      "source_location": "L111",
+      "id": "application_models_vote_str",
+      "community": 0,
+      "norm_label": ".__str__()"
+    },
+    {
+      "label": "An abstract base class model that provides self-updating     'created_at' and '",
+      "file_type": "rationale",
+      "source_file": "application/models.py",
+      "source_location": "L9",
+      "id": "application_models_rationale_9",
+      "community": 0,
+      "norm_label": "an abstract base class model that provides self-updating     'created_at' and '"
+    },
+    {
+      "label": "INTERVIEW NOTE (Architecture Choice):     We use a `OneToOneField` linking to D",
+      "file_type": "rationale",
+      "source_file": "application/models.py",
+      "source_location": "L25",
+      "id": "application_models_rationale_25",
+      "community": 0,
+      "norm_label": "interview note (architecture choice):     we use a `onetoonefield` linking to d"
+    },
+    {
+      "label": "INTERVIEW NOTE (Security & Integrity):     This model mathematically prevents d",
+      "file_type": "rationale",
+      "source_file": "application/models.py",
+      "source_location": "L92",
+      "id": "application_models_rationale_92",
+      "community": 0,
+      "norm_label": "interview note (security & integrity):     this model mathematically prevents d"
+    },
+    {
+      "label": "tests.py",
+      "file_type": "code",
+      "source_file": "application/tests.py",
+      "source_location": "L1",
+      "id": "application_tests_py",
+      "community": 3,
+      "norm_label": "tests.py"
+    },
+    {
+      "label": "AuthenticationAndRBACIntegrationTests",
+      "file_type": "code",
+      "source_file": "application/tests.py",
+      "source_location": "L7",
+      "id": "application_tests_authenticationandrbacintegrationtests",
+      "community": 3,
+      "norm_label": "authenticationandrbacintegrationtests"
+    },
+    {
+      "label": "TestCase",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "testcase",
+      "community": 3,
+      "norm_label": "testcase"
+    },
+    {
+      "label": ".test_standard_user_cannot_access_admin_routes()",
+      "file_type": "code",
+      "source_file": "application/tests.py",
+      "source_location": "L23",
+      "id": "application_tests_authenticationandrbacintegrationtests_test_standard_user_cannot_access_admin_routes",
+      "community": 3,
+      "norm_label": ".test_standard_user_cannot_access_admin_routes()"
+    },
+    {
+      "label": ".test_admin_user_can_access_admin_routes()",
+      "file_type": "code",
+      "source_file": "application/tests.py",
+      "source_location": "L35",
+      "id": "application_tests_authenticationandrbacintegrationtests_test_admin_user_can_access_admin_routes",
+      "community": 3,
+      "norm_label": ".test_admin_user_can_access_admin_routes()"
+    },
+    {
+      "label": "VotingTransactionIntegrationTests",
+      "file_type": "code",
+      "source_file": "application/tests.py",
+      "source_location": "L41",
+      "id": "application_tests_votingtransactionintegrationtests",
+      "community": 3,
+      "norm_label": "votingtransactionintegrationtests"
+    },
+    {
+      "label": ".setUp()",
+      "file_type": "code",
+      "source_file": "application/tests.py",
+      "source_location": "L42",
+      "id": "application_tests_votingtransactionintegrationtests_setup",
+      "community": 3,
+      "norm_label": ".setup()"
+    },
+    {
+      "label": ".test_successful_vote_transaction()",
+      "file_type": "code",
+      "source_file": "application/tests.py",
+      "source_location": "L63",
+      "id": "application_tests_votingtransactionintegrationtests_test_successful_vote_transaction",
+      "community": 3,
+      "norm_label": ".test_successful_vote_transaction()"
+    },
+    {
+      "label": ".test_duplicate_vote_prevention_integrity_error()",
+      "file_type": "code",
+      "source_file": "application/tests.py",
+      "source_location": "L82",
+      "id": "application_tests_votingtransactionintegrationtests_test_duplicate_vote_prevention_integrity_error",
+      "community": 3,
+      "norm_label": ".test_duplicate_vote_prevention_integrity_error()"
+    },
+    {
+      "label": "Test that RBAC strictly prevents non-admins from hitting restricted views.",
+      "file_type": "rationale",
+      "source_file": "application/tests.py",
+      "source_location": "L24",
+      "id": "application_tests_rationale_24",
+      "community": 3,
+      "norm_label": "test that rbac strictly prevents non-admins from hitting restricted views."
+    },
+    {
+      "label": "Test that authorized admins can access restricted views.",
+      "file_type": "rationale",
+      "source_file": "application/tests.py",
+      "source_location": "L36",
+      "id": "application_tests_rationale_36",
+      "community": 3,
+      "norm_label": "test that authorized admins can access restricted views."
+    },
+    {
+      "label": "Test that a valid user can successfully cast exactly one vote.",
+      "file_type": "rationale",
+      "source_file": "application/tests.py",
+      "source_location": "L64",
+      "id": "application_tests_rationale_64",
+      "community": 3,
+      "norm_label": "test that a valid user can successfully cast exactly one vote."
+    },
+    {
+      "label": "Test that the system gracefully handles and prevents a duplicate vote via DB con",
+      "file_type": "rationale",
+      "source_file": "application/tests.py",
+      "source_location": "L83",
+      "id": "application_tests_rationale_83",
+      "community": 3,
+      "norm_label": "test that the system gracefully handles and prevents a duplicate vote via db con"
+    },
+    {
+      "label": "urls.py",
+      "file_type": "code",
+      "source_file": "application/urls.py",
+      "source_location": "L1",
+      "id": "application_urls_py",
+      "community": 5,
+      "norm_label": "urls.py"
+    },
+    {
+      "label": "views.py",
+      "file_type": "code",
+      "source_file": "application/views.py",
+      "source_location": "L1",
+      "id": "application_views_py",
+      "community": 1,
+      "norm_label": "views.py"
+    },
+    {
+      "label": "is_admin()",
+      "file_type": "code",
+      "source_file": "application/views.py",
+      "source_location": "L20",
+      "id": "application_views_is_admin",
+      "community": 1,
+      "norm_label": "is_admin()"
+    },
+    {
+      "label": "home()",
+      "file_type": "code",
+      "source_file": "application/views.py",
+      "source_location": "L26",
+      "id": "application_views_home",
+      "community": 1,
+      "norm_label": "home()"
+    },
+    {
+      "label": "register()",
+      "file_type": "code",
+      "source_file": "application/views.py",
+      "source_location": "L29",
+      "id": "application_views_register",
+      "community": 1,
+      "norm_label": "register()"
+    },
+    {
+      "label": "login_view()",
+      "file_type": "code",
+      "source_file": "application/views.py",
+      "source_location": "L58",
+      "id": "application_views_login_view",
+      "community": 1,
+      "norm_label": "login_view()"
+    },
+    {
+      "label": "Admin_login_view()",
+      "file_type": "code",
+      "source_file": "application/views.py",
+      "source_location": "L76",
+      "id": "application_views_admin_login_view",
+      "community": 1,
+      "norm_label": "admin_login_view()"
+    },
+    {
+      "label": "logout_view()",
+      "file_type": "code",
+      "source_file": "application/views.py",
+      "source_location": "L94",
+      "id": "application_views_logout_view",
+      "community": 1,
+      "norm_label": "logout_view()"
+    },
+    {
+      "label": "voter_registration()",
+      "file_type": "code",
+      "source_file": "application/views.py",
+      "source_location": "L103",
+      "id": "application_views_voter_registration",
+      "community": 1,
+      "norm_label": "voter_registration()"
+    },
+    {
+      "label": "voter_list()",
+      "file_type": "code",
+      "source_file": "application/views.py",
+      "source_location": "L180",
+      "id": "application_views_voter_list",
+      "community": 1,
+      "norm_label": "voter_list()"
+    },
+    {
+      "label": "add_party()",
+      "file_type": "code",
+      "source_file": "application/views.py",
+      "source_location": "L185",
+      "id": "application_views_add_party",
+      "community": 1,
+      "norm_label": "add_party()"
+    },
+    {
+      "label": "add_election()",
+      "file_type": "code",
+      "source_file": "application/views.py",
+      "source_location": "L196",
+      "id": "application_views_add_election",
+      "community": 1,
+      "norm_label": "add_election()"
+    },
+    {
+      "label": "elections()",
+      "file_type": "code",
+      "source_file": "application/views.py",
+      "source_location": "L218",
+      "id": "application_views_elections",
+      "community": 1,
+      "norm_label": "elections()"
+    },
+    {
+      "label": "cast_vote_made()",
+      "file_type": "code",
+      "source_file": "application/views.py",
+      "source_location": "L223",
+      "id": "application_views_cast_vote_made",
+      "community": 1,
+      "norm_label": "cast_vote_made()"
+    },
+    {
+      "label": "vote_made()",
+      "file_type": "code",
+      "source_file": "application/views.py",
+      "source_location": "L230",
+      "id": "application_views_vote_made",
+      "community": 1,
+      "norm_label": "vote_made()"
+    },
+    {
+      "label": "view_result()",
+      "file_type": "code",
+      "source_file": "application/views.py",
+      "source_location": "L289",
+      "id": "application_views_view_result",
+      "community": 1,
+      "norm_label": "view_result()"
+    },
+    {
+      "label": "result()",
+      "file_type": "code",
+      "source_file": "application/views.py",
+      "source_location": "L293",
+      "id": "application_views_result",
+      "community": 1,
+      "norm_label": "result()"
+    },
+    {
+      "label": "view_candidates()",
+      "file_type": "code",
+      "source_file": "application/views.py",
+      "source_location": "L319",
+      "id": "application_views_view_candidates",
+      "community": 1,
+      "norm_label": "view_candidates()"
+    },
+    {
+      "label": "INTERVIEW NOTE (Concurrency & Transactions):     This is the most critical view",
+      "file_type": "rationale",
+      "source_file": "application/views.py",
+      "source_location": "L231",
+      "id": "application_views_rationale_231",
+      "community": 1,
+      "norm_label": "interview note (concurrency & transactions):     this is the most critical view"
+    },
+    {
+      "label": "INTERVIEW NOTE (ORM Optimization):     Instead of fetching all votes and counti",
+      "file_type": "rationale",
+      "source_file": "application/views.py",
+      "source_location": "L294",
+      "id": "application_views_rationale_294",
+      "community": 1,
+      "norm_label": "interview note (orm optimization):     instead of fetching all votes and counti"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "application/__init__.py",
+      "source_location": "L1",
+      "id": "application_init_py",
+      "community": 5,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "0001_initial.py",
+      "file_type": "code",
+      "source_file": "application/migrations/0001_initial.py",
+      "source_location": "L1",
+      "id": "application_migrations_0001_initial_py",
+      "community": 6,
+      "norm_label": "0001_initial.py"
+    },
+    {
+      "label": "Migration",
+      "file_type": "code",
+      "source_file": "application/migrations/0001_initial.py",
+      "source_location": "L8",
+      "id": "migrations_0001_initial_migration",
+      "community": 6,
+      "norm_label": "migration"
+    },
+    {
+      "label": "0002_auto_20250310_0119.py",
+      "file_type": "code",
+      "source_file": "application/migrations/0002_auto_20250310_0119.py",
+      "source_location": "L1",
+      "id": "application_migrations_0002_auto_20250310_0119_py",
+      "community": 10,
+      "norm_label": "0002_auto_20250310_0119.py"
+    },
+    {
+      "label": "Migration",
+      "file_type": "code",
+      "source_file": "application/migrations/0002_auto_20250310_0119.py",
+      "source_location": "L6",
+      "id": "migrations_0002_auto_20250310_0119_migration",
+      "community": 10,
+      "norm_label": "migration"
+    },
+    {
+      "label": "0003_delete_election_date.py",
+      "file_type": "code",
+      "source_file": "application/migrations/0003_delete_election_date.py",
+      "source_location": "L1",
+      "id": "application_migrations_0003_delete_election_date_py",
+      "community": 11,
+      "norm_label": "0003_delete_election_date.py"
+    },
+    {
+      "label": "Migration",
+      "file_type": "code",
+      "source_file": "application/migrations/0003_delete_election_date.py",
+      "source_location": "L6",
+      "id": "migrations_0003_delete_election_date_migration",
+      "community": 11,
+      "norm_label": "migration"
+    },
+    {
+      "label": "0004_cast_vote.py",
+      "file_type": "code",
+      "source_file": "application/migrations/0004_cast_vote.py",
+      "source_location": "L1",
+      "id": "application_migrations_0004_cast_vote_py",
+      "community": 7,
+      "norm_label": "0004_cast_vote.py"
+    },
+    {
+      "label": "Migration",
+      "file_type": "code",
+      "source_file": "application/migrations/0004_cast_vote.py",
+      "source_location": "L7",
+      "id": "migrations_0004_cast_vote_migration",
+      "community": 7,
+      "norm_label": "migration"
+    },
+    {
+      "label": "0005_election_alter_candidate_age_alter_candidate_mobile_and_more.py",
+      "file_type": "code",
+      "source_file": "application/migrations/0005_election_alter_candidate_age_alter_candidate_mobile_and_more.py",
+      "source_location": "L1",
+      "id": "application_migrations_0005_election_alter_candidate_age_alter_candidate_mobile_and_more_py",
+      "community": 8,
+      "norm_label": "0005_election_alter_candidate_age_alter_candidate_mobile_and_more.py"
+    },
+    {
+      "label": "Migration",
+      "file_type": "code",
+      "source_file": "application/migrations/0005_election_alter_candidate_age_alter_candidate_mobile_and_more.py",
+      "source_location": "L8",
+      "id": "migrations_0005_election_alter_candidate_age_alter_candidate_mobile_and_more_migration",
+      "community": 8,
+      "norm_label": "migration"
+    },
+    {
+      "label": "0006_alter_party_options_candidate_created_at_and_more.py",
+      "file_type": "code",
+      "source_file": "application/migrations/0006_alter_party_options_candidate_created_at_and_more.py",
+      "source_location": "L1",
+      "id": "application_migrations_0006_alter_party_options_candidate_created_at_and_more_py",
+      "community": 9,
+      "norm_label": "0006_alter_party_options_candidate_created_at_and_more.py"
+    },
+    {
+      "label": "Migration",
+      "file_type": "code",
+      "source_file": "application/migrations/0006_alter_party_options_candidate_created_at_and_more.py",
+      "source_location": "L9",
+      "id": "migrations_0006_alter_party_options_candidate_created_at_and_more_migration",
+      "community": 9,
+      "norm_label": "migration"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "application/migrations/__init__.py",
+      "source_location": "L1",
+      "id": "application_migrations_init_py",
+      "community": 16,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "settings.py",
+      "file_type": "code",
+      "source_file": "online_voting/settings.py",
+      "source_location": "L1",
+      "id": "online_voting_settings_py",
+      "community": 12,
+      "norm_label": "settings.py"
+    },
+    {
+      "label": "Django settings for online_voting project.  Generated by 'django-admin startpr",
+      "file_type": "rationale",
+      "source_file": "online_voting/settings.py",
+      "source_location": "L1",
+      "id": "online_voting_settings_rationale_1",
+      "community": 12,
+      "norm_label": "django settings for online_voting project.  generated by 'django-admin startpr"
+    },
+    {
+      "label": "urls.py",
+      "file_type": "code",
+      "source_file": "online_voting/urls.py",
+      "source_location": "L1",
+      "id": "online_voting_urls_py",
+      "community": 13,
+      "norm_label": "urls.py"
+    },
+    {
+      "label": "online_voting URL Configuration  The `urlpatterns` list routes URLs to views.",
+      "file_type": "rationale",
+      "source_file": "online_voting/urls.py",
+      "source_location": "L1",
+      "id": "online_voting_urls_rationale_1",
+      "community": 13,
+      "norm_label": "online_voting url configuration  the `urlpatterns` list routes urls to views."
+    },
+    {
+      "label": "wsgi.py",
+      "file_type": "code",
+      "source_file": "online_voting/wsgi.py",
+      "source_location": "L1",
+      "id": "online_voting_wsgi_py",
+      "community": 14,
+      "norm_label": "wsgi.py"
+    },
+    {
+      "label": "WSGI config for online_voting project.  It exposes the WSGI callable as a modu",
+      "file_type": "rationale",
+      "source_file": "online_voting/wsgi.py",
+      "source_location": "L1",
+      "id": "online_voting_wsgi_rationale_1",
+      "community": 14,
+      "norm_label": "wsgi config for online_voting project.  it exposes the wsgi callable as a modu"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "online_voting/__init__.py",
+      "source_location": "L1",
+      "id": "online_voting_init_py",
+      "community": 17,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "Django Online Voting System",
+      "file_type": "document",
+      "source_file": "README.md",
+      "id": "readme_django_online_voting_system",
+      "community": 18,
+      "norm_label": "django online voting system"
+    },
+    {
+      "label": "Financial-Grade Transaction Safety",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "id": "readme_transaction_safety",
+      "community": 2,
+      "norm_label": "financial-grade transaction safety"
+    },
+    {
+      "label": "Role-Based Access Control (RBAC)",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "id": "readme_rbac",
+      "community": 2,
+      "norm_label": "role-based access control (rbac)"
+    },
+    {
+      "label": "Base Template",
+      "file_type": "code",
+      "source_file": "template/base.html",
+      "id": "base_html",
+      "community": 2,
+      "norm_label": "base template"
+    },
+    {
+      "label": "Add Election Template",
+      "file_type": "code",
+      "source_file": "template/addelection.html",
+      "id": "addelection_html",
+      "community": 2,
+      "norm_label": "add election template"
+    },
+    {
+      "label": "Add Party Template",
+      "file_type": "code",
+      "source_file": "template/addparty.html",
+      "id": "addparty_html",
+      "community": 2,
+      "norm_label": "add party template"
+    },
+    {
+      "label": "Candidate List Template",
+      "file_type": "code",
+      "source_file": "template/candidatelist.html",
+      "id": "candidatelist_html",
+      "community": 2,
+      "norm_label": "candidate list template"
+    },
+    {
+      "label": "Candidate Registration Template",
+      "file_type": "code",
+      "source_file": "template/candidateregistration.html",
+      "id": "candidateregistration_html",
+      "community": 1,
+      "norm_label": "candidate registration template"
+    },
+    {
+      "label": "Home Template",
+      "file_type": "code",
+      "source_file": "template/home.html",
+      "id": "home_html",
+      "community": 2,
+      "norm_label": "home template"
+    },
+    {
+      "label": "Login Template",
+      "file_type": "code",
+      "source_file": "template/login.html",
+      "id": "login_html",
+      "community": 2,
+      "norm_label": "login template"
+    },
+    {
+      "label": "Register Template",
+      "file_type": "code",
+      "source_file": "template/register.html",
+      "id": "register_html",
+      "community": 2,
+      "norm_label": "register template"
+    },
+    {
+      "label": "Select Election Template",
+      "file_type": "code",
+      "source_file": "template/select_election.html",
+      "id": "select_election_html",
+      "community": 2,
+      "norm_label": "select election template"
+    },
+    {
+      "label": "View Candidates Template",
+      "file_type": "code",
+      "source_file": "template/view_candidates.html",
+      "id": "view_candidates_html",
+      "community": 2,
+      "norm_label": "view candidates template"
+    },
+    {
+      "label": "View Election Results Dashboard",
+      "file_type": "code",
+      "source_file": "template/view_election.html",
+      "id": "view_election_html",
+      "community": 2,
+      "norm_label": "view election results dashboard"
+    },
+    {
+      "label": "Vote Count Template",
+      "file_type": "code",
+      "source_file": "template/votecount.html",
+      "id": "votecount_html",
+      "community": 2,
+      "norm_label": "vote count template"
+    },
+    {
+      "label": "Voter Register Template",
+      "file_type": "code",
+      "source_file": "template/voterregister.html",
+      "id": "voterregister_html",
+      "community": 2,
+      "norm_label": "voter register template"
+    },
+    {
+      "label": "Voter List Template",
+      "file_type": "code",
+      "source_file": "template/voter_list.html",
+      "id": "voter_list_html",
+      "community": 2,
+      "norm_label": "voter list template"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/admin.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "application_admin_py",
+      "target": "application_admin_candidateadmin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/admin.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "application_admin_py",
+      "target": "application_admin_electionadmin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/admin.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "application_admin_py",
+      "target": "application_admin_partyadmin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/admin.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "application_admin_py",
+      "target": "application_admin_voteadmin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/admin.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "application_admin_py",
+      "target": "application_admin_voteradmin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "application_admin_py",
+      "target": "application_models_candidate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "application_admin_py",
+      "target": "application_models_election",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "application_admin_py",
+      "target": "application_models_party",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "application_admin_py",
+      "target": "application_models_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "application_admin_py",
+      "target": "application_models_vote",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "application_admin_py",
+      "target": "application_models_voter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_candidateadmin",
+      "target": "application_models_candidate",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_candidateadmin",
+      "target": "application_models_election",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_candidateadmin",
+      "target": "application_models_party",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_candidateadmin",
+      "target": "application_models_vote",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_candidateadmin",
+      "target": "application_models_voter",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_voteradmin",
+      "target": "application_models_candidate",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_voteradmin",
+      "target": "application_models_election",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_voteradmin",
+      "target": "application_models_party",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_voteradmin",
+      "target": "application_models_vote",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_voteradmin",
+      "target": "application_models_voter",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_voteadmin",
+      "target": "application_models_candidate",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_voteadmin",
+      "target": "application_models_election",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_voteadmin",
+      "target": "application_models_party",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_voteadmin",
+      "target": "application_models_vote",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_voteadmin",
+      "target": "application_models_voter",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_electionadmin",
+      "target": "application_models_candidate",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_electionadmin",
+      "target": "application_models_election",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_electionadmin",
+      "target": "application_models_party",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_electionadmin",
+      "target": "application_models_vote",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_electionadmin",
+      "target": "application_models_voter",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_partyadmin",
+      "target": "application_models_candidate",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_partyadmin",
+      "target": "application_models_election",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_partyadmin",
+      "target": "application_models_party",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_partyadmin",
+      "target": "application_models_vote",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/admin.py",
+      "source_location": "L2",
+      "weight": 0.8,
+      "source": "application_admin_partyadmin",
+      "target": "application_models_voter",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/apps.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "application_apps_py",
+      "target": "application_apps_applicationconfig",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "application/apps.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "application_apps_applicationconfig",
+      "target": "appconfig",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/forms.py",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "application_forms_py",
+      "target": "application_forms_candidateprofileform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/forms.py",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "application_forms_py",
+      "target": "application_forms_meta",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/forms.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "application_forms_py",
+      "target": "application_forms_userregistrationform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/forms.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "application_forms_py",
+      "target": "application_forms_voterprofileform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "application_forms_py",
+      "target": "application_models_candidate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "application_forms_py",
+      "target": "application_models_election",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "application_forms_py",
+      "target": "application_models_party",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "application_forms_py",
+      "target": "application_models_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "application_forms_py",
+      "target": "application_models_voter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_forms_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "application/forms.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "application_forms_userregistrationform",
+      "target": "application_forms_userregistrationform_clean",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 0.8,
+      "source": "application_forms_userregistrationform",
+      "target": "application_models_candidate",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 0.8,
+      "source": "application_forms_userregistrationform",
+      "target": "application_models_election",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 0.8,
+      "source": "application_forms_userregistrationform",
+      "target": "application_models_party",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 0.8,
+      "source": "application_forms_userregistrationform",
+      "target": "application_models_voter",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_forms_userregistrationform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "application_views_register",
+      "target": "application_forms_userregistrationform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L105",
+      "weight": 1.0,
+      "source": "application_views_voter_registration",
+      "target": "application_forms_userregistrationform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "application/views.py",
+      "source_location": "L143",
+      "weight": 1.0,
+      "source": "candidateregistration_html",
+      "target": "application_forms_userregistrationform"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 0.8,
+      "source": "application_forms_meta",
+      "target": "application_models_candidate",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 0.8,
+      "source": "application_forms_meta",
+      "target": "application_models_election",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 0.8,
+      "source": "application_forms_meta",
+      "target": "application_models_party",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 0.8,
+      "source": "application_forms_meta",
+      "target": "application_models_voter",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 0.8,
+      "source": "application_forms_voterprofileform",
+      "target": "application_models_candidate",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 0.8,
+      "source": "application_forms_voterprofileform",
+      "target": "application_models_election",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 0.8,
+      "source": "application_forms_voterprofileform",
+      "target": "application_models_party",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 0.8,
+      "source": "application_forms_voterprofileform",
+      "target": "application_models_voter",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_forms_voterprofileform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "application_views_voter_registration",
+      "target": "application_forms_voterprofileform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 0.8,
+      "source": "application_forms_candidateprofileform",
+      "target": "application_models_candidate",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 0.8,
+      "source": "application_forms_candidateprofileform",
+      "target": "application_models_election",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 0.8,
+      "source": "application_forms_candidateprofileform",
+      "target": "application_models_party",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/forms.py",
+      "source_location": "L3",
+      "weight": 0.8,
+      "source": "application_forms_candidateprofileform",
+      "target": "application_models_voter",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_forms_candidateprofileform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "application/views.py",
+      "source_location": "L144",
+      "weight": 1.0,
+      "source": "candidateregistration_html",
+      "target": "application_forms_candidateprofileform"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "application_models_py",
+      "target": "application_models_candidate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "application_models_py",
+      "target": "application_models_election",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L104",
+      "weight": 1.0,
+      "source": "application_models_py",
+      "target": "application_models_meta",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "application_models_py",
+      "target": "application_models_party",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "application_models_py",
+      "target": "application_models_timestampedmodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "application_models_py",
+      "target": "application_models_vote",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "application_models_py",
+      "target": "application_models_voter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_models_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "application_models_candidate",
+      "target": "application_models_timestampedmodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "application_models_election",
+      "target": "application_models_timestampedmodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "application_models_party",
+      "target": "application_models_timestampedmodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "application_models_rationale_9",
+      "target": "application_models_timestampedmodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "application_models_vote",
+      "target": "application_models_timestampedmodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "application_models_voter",
+      "target": "application_models_timestampedmodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "application_models_rationale_25",
+      "target": "application_models_voter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "application_models_voter",
+      "target": "application_models_vote_str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/tests.py",
+      "source_location": "L4",
+      "weight": 0.8,
+      "source": "application_tests_authenticationandrbacintegrationtests",
+      "target": "application_models_voter",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "application_tests_py",
+      "target": "application_models_voter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/tests.py",
+      "source_location": "L4",
+      "weight": 0.8,
+      "source": "application_tests_votingtransactionintegrationtests",
+      "target": "application_models_voter",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_models_voter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "application_models_election",
+      "target": "application_models_vote_str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/tests.py",
+      "source_location": "L4",
+      "weight": 0.8,
+      "source": "application_tests_authenticationandrbacintegrationtests",
+      "target": "application_models_election",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "application_tests_py",
+      "target": "application_models_election",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/tests.py",
+      "source_location": "L4",
+      "weight": 0.8,
+      "source": "application_tests_votingtransactionintegrationtests",
+      "target": "application_models_election",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_models_election",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "application_models_party",
+      "target": "application_models_vote_str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/tests.py",
+      "source_location": "L4",
+      "weight": 0.8,
+      "source": "application_tests_authenticationandrbacintegrationtests",
+      "target": "application_models_party",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "application_tests_py",
+      "target": "application_models_party",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/tests.py",
+      "source_location": "L4",
+      "weight": 0.8,
+      "source": "application_tests_votingtransactionintegrationtests",
+      "target": "application_models_party",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_models_party",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "application_models_candidate",
+      "target": "application_models_vote_str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/tests.py",
+      "source_location": "L4",
+      "weight": 0.8,
+      "source": "application_tests_authenticationandrbacintegrationtests",
+      "target": "application_models_candidate",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "application_tests_py",
+      "target": "application_models_candidate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/tests.py",
+      "source_location": "L4",
+      "weight": 0.8,
+      "source": "application_tests_votingtransactionintegrationtests",
+      "target": "application_models_candidate",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_models_candidate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L92",
+      "weight": 1.0,
+      "source": "application_models_rationale_92",
+      "target": "application_models_vote",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "application/models.py",
+      "source_location": "L111",
+      "weight": 1.0,
+      "source": "application_models_vote",
+      "target": "application_models_vote_str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/tests.py",
+      "source_location": "L4",
+      "weight": 0.8,
+      "source": "application_tests_authenticationandrbacintegrationtests",
+      "target": "application_models_vote",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "application_tests_py",
+      "target": "application_models_vote",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "application/tests.py",
+      "source_location": "L4",
+      "weight": 0.8,
+      "source": "application_tests_votingtransactionintegrationtests",
+      "target": "application_models_vote",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_models_vote",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "application_tests_py",
+      "target": "application_tests_authenticationandrbacintegrationtests",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "application_tests_py",
+      "target": "application_tests_votingtransactionintegrationtests",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "application_tests_authenticationandrbacintegrationtests",
+      "target": "application_tests_authenticationandrbacintegrationtests_test_admin_user_can_access_admin_routes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "application_tests_authenticationandrbacintegrationtests",
+      "target": "application_tests_authenticationandrbacintegrationtests_test_standard_user_cannot_access_admin_routes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "application_tests_authenticationandrbacintegrationtests",
+      "target": "application_tests_votingtransactionintegrationtests_setup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "application_tests_authenticationandrbacintegrationtests",
+      "target": "testcase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "application_tests_votingtransactionintegrationtests",
+      "target": "testcase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "application_tests_rationale_24",
+      "target": "application_tests_authenticationandrbacintegrationtests_test_standard_user_cannot_access_admin_routes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "application_tests_rationale_36",
+      "target": "application_tests_authenticationandrbacintegrationtests_test_admin_user_can_access_admin_routes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "application_tests_votingtransactionintegrationtests",
+      "target": "application_tests_votingtransactionintegrationtests_setup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "application_tests_votingtransactionintegrationtests",
+      "target": "application_tests_votingtransactionintegrationtests_test_duplicate_vote_prevention_integrity_error",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "application_tests_votingtransactionintegrationtests",
+      "target": "application_tests_votingtransactionintegrationtests_test_successful_vote_transaction",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "application_tests_rationale_64",
+      "target": "application_tests_votingtransactionintegrationtests_test_successful_vote_transaction",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "application/tests.py",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "application_tests_rationale_83",
+      "target": "application_tests_votingtransactionintegrationtests_test_duplicate_vote_prevention_integrity_error",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "application/urls.py",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "application_urls_py",
+      "target": "application_init_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L196",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_views_add_election",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L185",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_views_add_party",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L76",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_views_admin_login_view",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L223",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_views_cast_vote_made",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L218",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_views_elections",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_views_home",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_views_is_admin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_views_login_view",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L94",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_views_logout_view",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_views_register",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L293",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_views_result",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L319",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_views_view_candidates",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L289",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_views_view_result",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L230",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_views_vote_made",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L180",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_views_voter_list",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L103",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "application_views_voter_registration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L141",
+      "weight": 1.0,
+      "source": "application_views_py",
+      "target": "candidateregistration_html",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "application_views_admin_login_view",
+      "target": "application_views_is_admin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L231",
+      "weight": 1.0,
+      "source": "application_views_rationale_231",
+      "target": "application_views_vote_made",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "application/views.py",
+      "source_location": "L294",
+      "weight": 1.0,
+      "source": "application_views_rationale_294",
+      "target": "application_views_result",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/migrations/0001_initial.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "application_migrations_0001_initial_py",
+      "target": "migrations_0001_initial_migration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/migrations/0002_auto_20250310_0119.py",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "application_migrations_0002_auto_20250310_0119_py",
+      "target": "migrations_0002_auto_20250310_0119_migration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/migrations/0003_delete_election_date.py",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "application_migrations_0003_delete_election_date_py",
+      "target": "migrations_0003_delete_election_date_migration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/migrations/0004_cast_vote.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "application_migrations_0004_cast_vote_py",
+      "target": "migrations_0004_cast_vote_migration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/migrations/0005_election_alter_candidate_age_alter_candidate_mobile_and_more.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "application_migrations_0005_election_alter_candidate_age_alter_candidate_mobile_and_more_py",
+      "target": "migrations_0005_election_alter_candidate_age_alter_candidate_mobile_and_more_migration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "application/migrations/0006_alter_party_options_candidate_created_at_and_more.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "application_migrations_0006_alter_party_options_candidate_created_at_and_more_py",
+      "target": "migrations_0006_alter_party_options_candidate_created_at_and_more_migration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "online_voting/settings.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "online_voting_settings_rationale_1",
+      "target": "online_voting_settings_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "online_voting/urls.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "online_voting_urls_rationale_1",
+      "target": "online_voting_urls_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "online_voting/wsgi.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "online_voting_wsgi_rationale_1",
+      "target": "online_voting_wsgi_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "template/candidatelist.html",
+      "source": "candidatelist_html",
+      "target": "readme_transaction_safety"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "template/base.html",
+      "source": "base_html",
+      "target": "readme_rbac"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "template/addelection.html",
+      "source": "addelection_html",
+      "target": "base_html"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "template/addparty.html",
+      "source": "addparty_html",
+      "target": "base_html"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "template/candidatelist.html",
+      "source": "candidatelist_html",
+      "target": "base_html"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "template/candidateregistration.html",
+      "source": "candidateregistration_html",
+      "target": "base_html"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "template/home.html",
+      "source": "home_html",
+      "target": "base_html"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "template/login.html",
+      "source": "login_html",
+      "target": "base_html"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "template/register.html",
+      "source": "register_html",
+      "target": "base_html"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "template/select_election.html",
+      "source": "select_election_html",
+      "target": "base_html"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "template/view_candidates.html",
+      "source": "view_candidates_html",
+      "target": "base_html"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "template/view_election.html",
+      "source": "view_election_html",
+      "target": "base_html"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "template/votecount.html",
+      "source": "votecount_html",
+      "target": "base_html"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "template/voter_list.html",
+      "source": "voter_list_html",
+      "target": "base_html"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "template/voterregister.html",
+      "source": "voterregister_html",
+      "target": "base_html"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "template/select_election.html",
+      "source": "select_election_html",
+      "target": "candidatelist_html"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "template/view_election.html",
+      "source": "view_election_html",
+      "target": "votecount_html"
+    }
+  ],
+  "hyperedges": []
+}

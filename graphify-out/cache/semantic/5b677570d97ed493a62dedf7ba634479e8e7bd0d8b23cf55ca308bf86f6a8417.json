@@ -1,0 +1,1 @@
+{"nodes": [{"id": "view_candidates_html", "label": "View Candidates Template", "file_type": "code", "source_file": "template/view_candidates.html"}], "edges": [{"source": "view_candidates_html", "target": "base_html", "relation": "implements", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "template/view_candidates.html"}], "hyperedges": []}

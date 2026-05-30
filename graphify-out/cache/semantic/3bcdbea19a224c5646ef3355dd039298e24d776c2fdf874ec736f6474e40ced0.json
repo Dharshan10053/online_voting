@@ -1,0 +1,1 @@
+{"nodes": [{"id": "voter_list_html", "label": "Voter List Template", "file_type": "code", "source_file": "template/voter_list.html"}], "edges": [{"source": "voter_list_html", "target": "base_html", "relation": "implements", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "template/voter_list.html"}], "hyperedges": []}

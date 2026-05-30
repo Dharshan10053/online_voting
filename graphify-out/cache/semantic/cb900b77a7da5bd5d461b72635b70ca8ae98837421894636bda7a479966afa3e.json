@@ -1,0 +1,1 @@
+{"nodes": [{"id": "addelection_html", "label": "Add Election Template", "file_type": "code", "source_file": "template/addelection.html"}], "edges": [{"source": "addelection_html", "target": "base_html", "relation": "implements", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "template/addelection.html"}], "hyperedges": []}
